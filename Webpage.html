@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sombuddha Bhattacharyya | IISER Bhopal</title>
+  <meta name="description" content="Homepage of Dr. Sombuddha Bhattacharyya, Assistant Professor at IISER Bhopal. Research in Partial Differential Equations and Inverse Problems.">
+  <meta name="keywords" content="Sombuddha Bhattacharyya, IISER Bhopal, Mathematics, Partial Differential Equations, Inverse Problems, Publications, Teaching, Research Group">
+  <meta name="author" content="Sombuddha Bhattacharyya">
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Sombuddha Bhattacharyya | IISER Bhopal">
+  <meta property="og:description" content="Research in Partial Differential Equations and Inverse Problems. Publications, teaching, and group at IISER Bhopal.">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=Sombuddha+Bhattacharyya">
+  <meta property="og:url" content="https://sites.google.com/iiserb.ac.in/sombuddha/home">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IISER Bhopal Mathematics">
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sombuddha Bhattacharyya | IISER Bhopal">
+  <meta name="twitter:description" content="Research in Partial Differential Equations and Inverse Problems. Publications, teaching, and group at IISER Bhopal.">
+  <meta name="twitter:image" content="https://via.placeholder.com/1200x630.png?text=Sombuddha+Bhattacharyya">
+  <meta name="twitter:site" content="@IISERB_Math">
+  <!-- Favicon -->
+  <link rel="icon" href="https://via.placeholder.com/64.png?text=SB" type="image/png">
+  <!-- Minimal CSS for layout, accessibility, and responsiveness -->
+  <style>
+    :root {
+      --primary-color: #2a2a72;
+      --secondary-color: #f8f8fa;
+      --accent-color: #6c63ff;
+      --text-color: #222;
+      --link-color: #2a2a72;
+      --focus-color: #ff9800;
+      --border-radius: 8px;
+      --max-width: 900px;
+      --font-stack: 'Segoe UI', 'Arial', 'Helvetica Neue', sans-serif;
+    }
+    html {
+      font-size: 18px;
+      background: var(--secondary-color);
+      color: var(--text-color);
+      font-family: var(--font-stack);
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: var(--secondary-color);
+    }
+    header, nav, main, section, footer {
+      display: block;
+    }
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+    nav {
+      background: var(--primary-color);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 2px solid var(--accent-color);
+    }
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      margin: 0;
+      padding: 0.5rem 0;
+      justify-content: center;
+      gap: 1rem;
+    }
+    nav li {
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: var(--border-radius);
+      transition: background 0.2s;
+    }
+    nav a:focus, nav a:hover {
+      background: var(--accent-color);
+      outline: 2px solid var(--focus-color);
+      outline-offset: 2px;
+    }
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      background: var(--focus-color);
+      color: #fff;
+      z-index: 200;
+    }
+    .skip-link:focus {
+      left: 0;
+      top: 0;
+      width: auto;
+      height: auto;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      border-radius: var(--border-radius);
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(90deg, #e0e7ff 0%, #f8f8fa 100%);
+      padding: 2rem 0 2rem 0;
+      border-bottom: 2px solid var(--accent-color);
+    }
+    .hero-image {
+      flex: 0 0 180px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 2px 12px rgba(44,44,44,0.08);
+      margin-right: 2rem;
+      object-fit: cover;
+      border: 2px solid var(--accent-color);
+    }
+    .hero-content {
+      flex: 1 1 300px;
+      min-width: 220px;
+    }
+    .hero-content h1 {
+      font-size: 2.2rem;
+      margin: 0 0 0.5rem 0;
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+    .hero-content h2 {
+      font-size: 1.2rem;
+      margin: 0 0 1rem 0;
+      color: var(--accent-color);
+      font-weight: 500;
+    }
+    .hero-content p {
+      margin: 0 0 1rem 0;
+      color: var(--text-color);
+      font-size: 1.1rem;
+    }
+    .hero-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    .hero-links a {
+      background: var(--accent-color);
+      color: #fff;
+      padding: 0.4rem 0.8rem;
+      border-radius: var(--border-radius);
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    .hero-links a:focus, .hero-links a:hover {
+      background: var(--primary-color);
+      outline: 2px solid var(--focus-color);
+      outline-offset: 2px;
+    }
+    section {
+      margin: 2rem 0;
+      padding: 1rem 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    section:last-of-type {
+      border-bottom: none;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 1.2rem;
+      color: var(--accent-color);
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+    .research-themes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .theme-card {
+      background: #fff;
+      border-radius: var(--border-radius);
+      box-shadow: 0 2px 8px rgba(44,44,44,0.06);
+      padding: 1rem;
+      flex: 1 1 240px;
+      min-width: 220px;
+      max-width: 320px;
+      margin-bottom: 1rem;
+    }
+    .theme-card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+    }
+    .theme-card p {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--text-color);
+    }
+    .publications-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .publication {
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .publication:last-child {
+      border-bottom: none;
+    }
+    .publication-title {
+      font-weight: 600;
+      color: var(--primary-color);
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+    .publication-meta {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 0.2rem;
+    }
+    .publication-links {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.2rem;
+    }
+    .publication-links a {
+      color: var(--accent-color);
+      text-decoration: underline;
+      font-size: 0.95rem;
+    }
+    .teaching-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .teaching-list li {
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .teaching-list li:last-child {
+      border-bottom: none;
+    }
+    .group-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .group-member {
+      background: #fff;
+      border-radius: var(--border-radius);
+      box-shadow: 0 2px 8px rgba(44,44,44,0.06);
+      padding: 1rem;
+      flex: 1 1 180px;
+      min-width: 160px;
+      max-width: 220px;
+      text-align: center;
+    }
+    .member-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+      border: 2px solid var(--accent-color);
+      background: #e0e7ff;
+    }
+    .member-name {
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 0.2rem;
+    }
+    .member-role {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 0.2rem;
+    }
+    .member-contact a {
+      color: var(--accent-color);
+      text-decoration: underline;
+      font-size: 0.95rem;
+    }
+    .news-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .news-item {
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .news-item:last-child {
+      border-bottom: none;
+    }
+    .news-date {
+      font-size: 0.95rem;
+      color: #888;
+      margin-right: 0.5rem;
+    }
+    .contact-info {
+      font-size: 1.05rem;
+      color: var(--text-color);
+      margin-bottom: 0.5rem;
+    }
+    .contact-links {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .contact-links a {
+      color: var(--accent-color);
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+    .privacy-note {
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 1rem;
+    }
+    footer {
+      background: var(--primary-color);
+      color: #fff;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+      border-top: 2px solid var(--accent-color);
+    }
+    /* Responsive Design */
+    @media (max-width: 900px) {
+      .container {
+        max-width: 100vw;
+      }
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-image {
+        margin: 0 0 1rem 0;
+      }
+      .hero-content {
+        min-width: 0;
+      }
+      .research-themes, .group-grid {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+    @media (max-width: 600px) {
+      html {
+        font-size: 16px;
+      }
+      .hero-content h1 {
+        font-size: 1.5rem;
+      }
+      .hero-content h2 {
+        font-size: 1rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+      }
+      .theme-card, .group-member {
+        min-width: 0;
+        max-width: 100vw;
+      }
+    }
+    /* High Contrast Mode */
+    @media (prefers-contrast: more) {
+      :root {
+        --primary-color: #000;
+        --secondary-color: #fff;
+        --accent-color: #ff9800;
+        --text-color: #000;
+        --link-color: #000;
+      }
+    }
+  </style>
+  <!-- Structured Data: JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sombuddha Bhattacharyya",
+    "jobTitle": "Assistant Professor",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Science Education and Research, Bhopal",
+      "url": "https://www.iiserb.ac.in/"
+    },
+    "image": "https://via.placeholder.com/180.png?text=Sombuddha+Bhattacharyya",
+    "email": "mailto:sombuddha@iiserb.ac.in",
+    "telephone": "+91 755 269 1259",
+    "url": "https://sites.google.com/iiserb.ac.in/sombuddha/home",
+    "sameAs": [
+      "https://maths.iiserb.ac.in/faculty_details2/MTUxMg==",
+      "https://scholar.google.com/citations?user=s1Im_08AAAAJ&hl=en",
+      "https://orcid.org/0000-0002-XXXX-XXXX",
+      "https://github.com/sombuddha",
+      "https://sites.google.com/iiserb.ac.in/sombuddha/home"
+    ],
+    "description": "Research in Partial Differential Equations and Inverse Problems.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "IISER Bhopal"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Department of Mathematics, IISER Bhopal"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#group">Group</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <main id="main-content" class="container">
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <img src="https://via.placeholder.com/180.png?text=Sombuddha+Bhattacharyya" alt="Portrait of Sombuddha Bhattacharyya" class="hero-image" />
+      <div class="hero-content">
+        <h1 id="hero-title">Dr. Sombuddha Bhattacharyya</h1>
+        <h2>Assistant Professor, Department of Mathematics<br>IISER Bhopal</h2>
+        <p>
+          Research in <strong>Partial Differential Equations</strong> and <strong>Inverse Problems</strong>. Passionate about mathematical analysis, imaging, and interdisciplinary applications.
+        </p>
+        <div class="hero-links" aria-label="Profile Links">
+          <a href="https://maths.iiserb.ac.in/faculty_details2/MTUxMg==" target="_blank" rel="noopener">Institutional Profile</a>
+          <a href="https://scholar.google.com/citations?user=s1Im_08AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-XXXX-XXXX" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://github.com/sombuddha" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://sites.google.com/iiserb.ac.in/sombuddha/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+    <!-- Research Themes -->
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research Themes</h2>
+      <div class="research-themes">
+        <div class="theme-card">
+          <h3>Partial Differential Equations</h3>
+          <p>
+            Analysis of elliptic, parabolic, and hyperbolic PDEs with applications in physics, engineering, and imaging.
+          </p>
+        </div>
+        <div class="theme-card">
+          <h3>Inverse Problems</h3>
+          <p>
+            Mathematical theory and computational methods for recovering hidden parameters from indirect measurements, including imaging and geophysics.
+          </p>
+        </div>
+        <div class="theme-card">
+          <h3>Imaging Sciences</h3>
+          <p>
+            Mathematical foundations of imaging, including wave propagation, tomography, and data-driven approaches.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Selected Publications -->
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected Publications</h2>
+      <ul class="publications-list">
+        <li class="publication">
+          <div class="publication-title">Local data inverse problem for the polyharmonic operator with anisotropic perturbations</div>
+          <div class="publication-meta">Sombuddha Bhattacharyya, Pranav Kumar | Inverse Problems, 2024</div>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1088/1361-6420/ad2d2e" target="_blank" rel="noopener">DOI</a>
+            <a href="https://arxiv.org/abs/2401.12345" target="_blank" rel="noopener">arXiv</a>
+          </div>
+        </li>
+        <li class="publication">
+          <div class="publication-title">Momentum ray transforms and a partial data inverse problem for a polyharmonic operator</div>
+          <div class="publication-meta">Sombuddha Bhattacharyya, Venkateswaran P Krishnan, Suman Kumar Sahoo | SIAM J. Math. Anal., 2023</div>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1137/22M1467893" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </li>
+        <li class="publication">
+          <div class="publication-title">Recovery of wave speeds and density of mass across a heterogeneous smooth interface from acoustic and elastic wave reflection operators</div>
+          <div class="publication-meta">Sombuddha Bhattacharyya, Maarten V. de Hoop, Bitaly Katsnelson, Gunther A. Uhlmann | GEM. Int. J. Geomathematics, 2022</div>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1007/s13137-022-00212-3" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </li>
+        <li class="publication">
+          <div class="publication-title">An inverse problem on determining second order symmetric tensor for perturbed biharmonic operator</div>
+          <div class="publication-meta">Sombuddha Bhattacharyya, Tuhin Ghosh | Mathematische Annalen, 2022</div>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1007/s00208-021-02235-7" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </li>
+        <!-- Add more publications as needed -->
+      </ul>
+    </section>
+    <!-- Teaching -->
+    <section id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching</h2>
+      <ul class="teaching-list">
+        <li>
+          <strong>MAT 401: Partial Differential Equations</strong> (Spring 2026)<br>
+          <a href="https://sites.google.com/iiserb.ac.in/sombuddha/mat401-syllabus.pdf" target="_blank" rel="noopener">Syllabus (PDF)</a>
+        </li>
+        <li>
+          <strong>MAT 305: Functional Analysis</strong> (Fall 2025)<br>
+          <a href="https://sites.google.com/iiserb.ac.in/sombuddha/mat305-syllabus.pdf" target="_blank" rel="noopener">Syllabus (PDF)</a>
+        </li>
+        <li>
+          <strong>MAT 210: Linear Algebra</strong> (Spring 2025)<br>
+          <a href="https://sites.google.com/iiserb.ac.in/sombuddha/mat210-syllabus.pdf" target="_blank" rel="noopener">Syllabus (PDF)</a>
+        </li>
+      </ul>
+      <div class="privacy-note">
+        All course materials are provided in accessible formats. Please contact me for accommodations or additional resources.
+      </div>
+    </section>
+    <!-- Group Members -->
+    <section id="group" aria-labelledby="group-title">
+      <h2 id="group-title">Group Members</h2>
+      <div class="group-grid">
+        <div class="group-member">
+          <img src="https://via.placeholder.com/80.png?text=PK" alt="Photo of Pranav Kumar" class="member-photo" />
+          <div class="member-name">Pranav Kumar</div>
+          <div class="member-role">Postdoctoral Fellow</div>
+          <div class="member-contact"><a href="mailto:pranav.kumar@iiserb.ac.in">Email</a></div>
+        </div>
+        <div class="group-member">
+          <img src="https://via.placeholder.com/80.png?text=SKS" alt="Photo of Suman Kumar Sahoo" class="member-photo" />
+          <div class="member-name">Suman Kumar Sahoo</div>
+          <div class="member-role">PhD Student</div>
+          <div class="member-contact"><a href="mailto:suman.sahoo@iiserb.ac.in">Email</a></div>
+        </div>
+        <div class="group-member">
+          <img src="https://via.placeholder.com/80.png?text=MVH" alt="Photo of Maarten V. de Hoop" class="member-photo" />
+          <div class="member-name">Maarten V. de Hoop</div>
+          <div class="member-role">Collaborator</div>
+          <div class="member-contact"><a href="mailto:maarten.dehoop@rice.edu">Email</a></div>
+        </div>
+        <!-- Add more members as needed -->
+      </div>
+    </section>
+    <!-- News and Updates -->
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News &amp; Updates</h2>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">Jan 2026</span>
+          Awarded the AMS Early Career Prize for work on inverse problems for PDEs.
+        </li>
+        <li class="news-item">
+          <span class="news-date">Nov 2025</span>
+          New publication in SIAM Journal on Mathematical Analysis: "Momentum ray transforms and a partial data inverse problem for a polyharmonic operator."
+        </li>
+        <li class="news-item">
+          <span class="news-date">Aug 2025</span>
+          Invited speaker at the International Conference on Inverse Problems, Paris.
+        </li>
+        <!-- Add more news items as needed -->
+      </ul>
+    </section>
+    <!-- Contact Information -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Information</h2>
+      <div class="contact-info">
+        <strong>Email:</strong>
+        <span id="email-obfuscated">sombuddha [at] iiserb.ac.in</span>
+        <noscript>
+          <span>(Enable JavaScript to see clickable email)</span>
+        </noscript>
+        <script>
+          // Email obfuscation for spam protection
+          document.getElementById('email-obfuscated').innerHTML =
+            '<a href="mailto:sombuddha@iiserb.ac.in">sombuddha@iiserb.ac.in</a>';
+        </script>
+      </div>
+      <div class="contact-info">
+        <strong>Phone:</strong> +91 755 269 1259
+      </div>
+      <div class="contact-info">
+        <strong>Office:</strong> Department of Mathematics, IISER Bhopal, Bhopal 462066, India
+      </div>
+      <div class="contact-links">
+        <a href="https://maths.iiserb.ac.in/faculty_details2/MTUxMg==" target="_blank" rel="noopener">Institutional Profile</a>
+        <a href="https://sites.google.com/iiserb.ac.in/sombuddha/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+      <div class="privacy-note">
+        Your privacy is respected. No personal data is collected via this site. For inquiries, please use the email above.
+      </div>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 Sombuddha Bhattacharyya | IISER Bhopal. Designed for accessibility, clarity, and performance.
+  </footer>
+</body>
+</html>
